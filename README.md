@@ -8,7 +8,7 @@
 ## About Me :
 Computer Engineering student focused on Software Development with strong foundations in Data Structures, AI, and Full-Stack Development. Experienced in designing and building AI-powered and MERN applications using Python, JavaScript, React, FastAPI, Flask, and MongoDB.
 
-Currently seeking Software Development internship opportunities to apply practical engineering skills and build impactful products.
+Currently seeking internship opportunities to apply practical engineering skills and build impactful products.
 
 Whether it is developing AI systems, architecting web platforms, or organizing technical workshops, I am constantly building, learning, and collaborating. Let's connect and create something impactful together 🤝
 
