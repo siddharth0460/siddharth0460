@@ -15,7 +15,9 @@ I'm a Computer Engineering undergraduate at Government Engineering College, Daho
 
 ## Technical skills
 
-- **Languages:** JavaScript, TypeScript, SQL
+- **Languages:** JavaScript, TypeScript, Python, SQL
 - **Web and APIs:** React, Next.js, Node.js, Express, FastAPI, REST APIs
 - **Data:** MongoDB, PostgreSQL, MySQL, SQLite
 - **Systems and testing:** Raspberry Pi, OpenCV, Git, unit and integration testing
+
+**Certification:** Oracle OCI 2025 Generative AI Professional
