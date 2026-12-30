@@ -1,55 +1,21 @@
-<h1 align="center">Hi, I'm Siddharth Pant 👋</h1>
+# Siddharth Pant
 
-<p align='center'>
-  <a href="mailto:siddharth.230180107028@gmail.com"><u>Gmail</u></a> &nbsp; &nbsp;
-  <a href="https://www.linkedin.com/in/gecdhd-comp-pant-siddharth/"><u>LinkedIn</u></a> &nbsp; &nbsp;
-</p>
+I'm a Computer Engineering undergraduate at Government Engineering College, Dahod, graduating in May 2027. I build full-stack web applications, REST APIs, and data workflows. I'm open to software engineering internships and entry-level roles involving backend services, databases, or internal tools.
 
-## About Me :
-Computer Engineering student focused on Software Development with strong foundations in Data Structures, AI, and Full-Stack Development. Experienced in designing and building AI-powered and MERN applications using Python, JavaScript, React, FastAPI, Flask, and MongoDB.
+[Portfolio](https://siddharth-pant-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gecdhd-comp-pant-siddharth)
 
-Currently seeking internship opportunities to apply practical engineering skills and build impactful products.
+## Selected projects
 
-Whether it is developing AI systems, architecting web platforms, or organizing technical workshops, I am constantly building, learning, and collaborating. Let's connect and create something impactful together 🤝
+| Project | Engineering work |
+| --- | --- |
+| [TaxCopilot](https://github.com/siddharth0460/tax-gpt) | Built a Next.js and FastAPI app for comparing two Indian income-tax regimes. The calculation engine handles the rules, while the AI layer explains the results separately. |
+| [EventPass](https://github.com/siddharth0460/event_ticket_booking) | Developed event setup and ticket booking flows. Integrated the booking UI with backend APIs for seat availability and input validation. |
+| [ByteBridges EMS](https://github.com/siddharth0460/ByteBridges-EMS) | Built a React and Express employee management system with four access roles, multi-stage approvals, and location-based attendance. |
+| [Smart Classroom](https://github.com/siddharth0460/IOT_Face_Detection) | Connected Raspberry Pi attendance clients to a central dashboard through authenticated REST endpoints. Optimized the OpenCV recognition pipeline and added automated SQLite backups. |
 
-## Skills :
+## Technical skills
 
-### Programming Languages:
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-### Web Development & Frameworks:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Databases:
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-
-### AI, Tools & Version Control:
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-## Current Projects:
-- **AI Tax Strategy Copilot** - Personalized tax advisory platform built with Next.js, React, FastAPI, and MongoDB featuring a custom RAG pipeline with Groq Llama 3.3.
-- **Face Detection Attendance System** - Automated attendance recording and reporting platform powered by OpenCV, Flask, and MongoDB.
-- **Employee Management System** - Role-based MERN stack application featuring JWT authentication, attendance, leave, and payroll modules.
-- **GTU Circular Alert Notification System** - Categorized academic alert platform providing real-time circular notifications via email.
-
-## Achievements & Certifications :
-- Oracle OCI 2025 Generative AI Professional
-- Green Skills & Artificial Intelligence (AICTE-Edunet)
-- Prompt Engineering (CSRBOX)
-- Active NCC Cadet (2024–Present)
+- **Languages:** JavaScript, TypeScript, SQL
+- **Web and APIs:** React, Next.js, Node.js, Express, FastAPI, REST APIs
+- **Data:** MongoDB, PostgreSQL, MySQL, SQLite
+- **Systems and testing:** Raspberry Pi, OpenCV, Git, unit and integration testing
