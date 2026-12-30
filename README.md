@@ -6,7 +6,7 @@ I build web applications, backend workflows and data-collection systems. I’m p
 
 I’m open to internships and entry-level technical roles in software engineering, backend or full-stack development, QA automation and data systems.
 
-[Portfolio](https://siddharth-pant-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gecdhd-comp-pant-siddharth)
+[Portfolio](https://siddharth-pant-portfolio.vercel.app/) · [Portfolio source](https://github.com/siddharth0460/portfolio) · [LinkedIn](https://www.linkedin.com/in/gecdhd-comp-pant-siddharth)
 
 ## Selected projects
 
